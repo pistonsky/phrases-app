@@ -20,7 +20,7 @@
     "@react-navigation/native-stack": "^7.20.0",
     "@rneui/base": "^5.0.0",
     "@sbaiahmed1/react-native-blur": "^6.0.2",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "i18n-js": "^3.9.2",
     "qs": "^6.16.0",
     "react": "19.2.3",
